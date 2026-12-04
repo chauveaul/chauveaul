@@ -33,6 +33,20 @@ brew install chauveaul/tap/vibe-rpc
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/chauveaul/Sotto"><img src="./assets/sotto.jpg" alt="Sotto Android voice dictation" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+
+### [Sotto](https://github.com/chauveaul/Sotto)
+
+Zero-network, fully local voice dictation and system-wide speech recognizer for **Android and GrapheneOS**, with **Microphone as its only permission**.
+
+Pairs on-device speech models (**Moonshine v2** and **NVIDIA Parakeet TDT** across 25 languages) with instant filler/self-correction cleanup, offline voice-note transcription, and optional local **Qwen / Gemma** rewriting. Available via **Obtainium** and signed GitHub Releases.
+
+</td>
+</tr>
 </table>
 
 <br>
