@@ -1,4 +1,4 @@
-<a href="https://portfolio-d8c46.web.app"><img src="./assets/header.svg" alt="Lucas Chauveau, Founding Engineer @ OctopusMap, AI Developer @ Fireraven.ai, CMS @ EPFL" width="100%"></a>
+<a href="https://lucaschauveau.ca"><img src="./assets/header.svg" alt="Lucas Chauveau, Founding Engineer @ OctopusMap, AI Developer @ Fireraven.ai, CMS @ EPFL" width="100%"></a>
 
 <br>
 
@@ -9,7 +9,6 @@ Hey, I'm Lucas, a developer from **Mont-Royal, QC** (Montréal area). Right now 
 - **Founding Engineer** at **OctopusMap**
 - **AI Developer** at **[Fireraven.ai](https://fireraven.ai)**, working on security & compliance for AI agents
 - Studying **CMS at EPFL**, after CS & Mathematics at Vanier College
-- Hackathon regular: 1st place at PolyHx, DawsHacks, BrébeufHx, JACHacks and CRC 2025, and a mentor at Hack the 6ix & MariHacks
 
 <br>
 
@@ -51,7 +50,7 @@ brew install chauveaul/tap/vibe-rpc
 Ready to create something extraordinary? Reach out, I'm always happy to chat.
 
 <p>
-<a href="https://portfolio-d8c46.web.app"><img src="./assets/btn-site.svg" alt="Portfolio" height="48"></a>
+<a href="https://lucaschauveau.ca"><img src="./assets/btn-site.svg" alt="Portfolio" height="48"></a>
 <a href="mailto:lucas@chauveau.dev"><img src="./assets/btn-mail.svg" alt="lucas@chauveau.dev" height="48"></a>
 <a href="https://www.linkedin.com/in/lucas-chauveau-201aba308/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="48"></a>
 <a href="https://discord.gg/GYVH5wnM"><img src="./assets/btn-discord.svg" alt="Discord" height="48"></a>
