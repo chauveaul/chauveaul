@@ -51,7 +51,13 @@ Pairs on-device speech models (**Moonshine v2** and **NVIDIA Parakeet TDT** acro
 
 <br>
 
-<img src="./assets/h-stack.svg" alt="03 Stack" width="100%">
+<img src="./assets/h-activity.svg" alt="03 Activity" width="100%">
+
+<a href="https://github.com/chauveaul/vibe-rpc"><img src="https://raw.githubusercontent.com/chauveaul/chauveaul/vibe-rpc-stats/activity.png" alt="Last 12 months coding activity via vibe-rpc" width="100%"></a>
+
+<br>
+
+<img src="./assets/h-stack.svg" alt="04 Stack" width="100%">
 
 <p>
 <img src="https://skillicons.dev/icons?i=go,ts,react,python,pytorch,nodejs,tailwind,firebase,supabase,threejs,blender,java,cpp,git,neovim&theme=dark&perline=15" alt="Go, TypeScript, React, Python, PyTorch, Node.js, Tailwind, Firebase, Supabase, Three.js, Blender, Java, C++, Git, Neovim">
@@ -59,7 +65,7 @@ Pairs on-device speech models (**Moonshine v2** and **NVIDIA Parakeet TDT** acro
 
 <br>
 
-<img src="./assets/h-contact.svg" alt="04 Get in touch" width="100%">
+<img src="./assets/h-contact.svg" alt="05 Get in touch" width="100%">
 
 Ready to create something extraordinary? Reach out, I'm always happy to chat.
 
