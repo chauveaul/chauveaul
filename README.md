@@ -1,30 +1,58 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=21&text=Lucas%20Chauveau&reversal=false&textBg=false&desc=Full-Stack%20Developer&descSize=30&descAlignY=56&fontAlignY=40)
+<a href="https://portfolio-d8c46.web.app"><img src="./assets/header.svg" alt="Lucas Chauveau, Founding Engineer @ OctopusMap, AI Developer @ Fireraven.ai, CMS @ EPFL" width="100%"></a>
 
-Hey, I'm Lucas. I am a Full-Stack Developer and Computer Science Student from 📍**Montréal, Canada**
+<br>
 
-## My technologies
-<!-- Will be adding tauri, vite etc -->
-![My Skills](https://skillicons.dev/icons?i=ts,js,nodejs,react,html,css,java,tailwind,express,appwrite,firebase,git,figma,neovim,go)
+<img src="./assets/h-now.svg" alt="01 Now" width="100%">
 
-## My Current Project
-I am currently working on writing an interpreter for a custom made language from scratch. This project is being achieved in go, giving me the opportunity to understand programming languages on a deeper level, all while learning golang that I have been looking at for a while.
+Hey, I'm Lucas, a developer from **Mont-Royal, QC** (Montréal area). Right now I'm:
 
-## Where to reach me
-You can connect with me on LinkedIn, or sending me a chat on Discord is always a viable option too 😁\
-\
-[![LinkedIn](https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin1.svg)](https://www.linkedin.com/in/lucas-chauveau-201aba308/) [![Discord](https://ziadoua.github.io/m3-Markdown-Badges/badges/Discord/discord1.svg)](https://discord.gg/GYVH5wnM)
+- **Founding Engineer** at **OctopusMap**
+- **AI Developer** at **[Fireraven.ai](https://fireraven.ai)**, working on security & compliance for AI agents
+- Studying **CMS at EPFL**, after CS & Mathematics at Vanier College
+- Hackathon regular: 1st place at PolyHx, DawsHacks, BrébeufHx, JACHacks and CRC 2025, and a mentor at Hack the 6ix & MariHacks
 
-<!--
-**chauveaul/chauveaul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+<img src="./assets/h-building.svg" alt="02 Currently building" width="100%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/chauveaul/vibe-rpc"><img src="./assets/vibe-rpc.jpg" alt="vibe-rpc dashboard" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+
+### [vibe-rpc](https://github.com/chauveaul/vibe-rpc)
+
+Discord Rich Presence and local coding stats for AI coding agents: **Claude Code, Codex, Antigravity, OpenCode, Copilot CLI and jcode**.
+
+It shows what your agent is doing right on your Discord profile, and turns your local transcripts into stats (active time, tokens, cost, streaks) in a **TUI**, a **web dashboard** and a **macOS notch panel**. One Go binary for macOS, Linux and Windows.
+
+```bash
+brew install chauveaul/tap/vibe-rpc
+```
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="./assets/h-stack.svg" alt="03 Stack" width="100%">
+
+<p>
+<img src="https://skillicons.dev/icons?i=go,ts,react,python,pytorch,nodejs,tailwind,firebase,supabase,threejs,blender,java,cpp,git,neovim&theme=dark&perline=15" alt="Go, TypeScript, React, Python, PyTorch, Node.js, Tailwind, Firebase, Supabase, Three.js, Blender, Java, C++, Git, Neovim">
+</p>
+
+<br>
+
+<img src="./assets/h-contact.svg" alt="04 Get in touch" width="100%">
+
+Ready to create something extraordinary? Reach out, I'm always happy to chat.
+
+<p>
+<a href="https://portfolio-d8c46.web.app"><img src="./assets/btn-site.svg" alt="Portfolio" height="48"></a>
+<a href="mailto:lucas@chauveau.dev"><img src="./assets/btn-mail.svg" alt="lucas@chauveau.dev" height="48"></a>
+<a href="https://www.linkedin.com/in/lucas-chauveau-201aba308/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="48"></a>
+<a href="https://discord.gg/GYVH5wnM"><img src="./assets/btn-discord.svg" alt="Discord" height="48"></a>
+</p>
