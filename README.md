@@ -47,6 +47,24 @@ Pairs on-device speech models (**Moonshine v2** and **NVIDIA Parakeet TDT** acro
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/chauveaul/makiwm"><img src="./assets/makiwm.svg" alt="makiwm scrollable-tiling window manager for macOS" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+
+### [makiwm](https://github.com/chauveaul/makiwm)
+
+A **niri-faithful scrollable-tiling window manager for macOS**, written in **Rust**.
+
+Ports niri's own scrolling layout engine, **KDL config** (with hot reload), and **JSON-lines IPC** to macOS — with infinite horizontal columns, dynamic vertical workspaces, a **CoreAnimation focus ring**, live **Overview thumbnails**, and optional **Dock scripting addition** acceleration.
+
+```bash
+brew install chauveaul/tap/makiwm
+```
+
+</td>
+</tr>
 </table>
 
 <br>
